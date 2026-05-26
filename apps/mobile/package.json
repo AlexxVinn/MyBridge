@@ -2,5 +2,8 @@
   "name": "@mybridge/mobile",
   "version": "0.1.0",
   "private": true,
-  "type": "commonjs"
+  "type": "commonjs",
+  "dependencies": {
+    "@mybridge/device-bridge-core": "0.1.0"
+  }
 }
