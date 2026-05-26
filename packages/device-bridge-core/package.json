@@ -1,0 +1,6 @@
+{
+  "name": "@mybridge/device-bridge-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs"
+}
