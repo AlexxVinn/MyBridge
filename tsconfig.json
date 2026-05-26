@@ -1,0 +1,14 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./packages/device-bridge-core"
+    },
+    {
+      "path": "./apps/desktop"
+    },
+    {
+      "path": "./apps/mobile"
+    }
+  ]
+}

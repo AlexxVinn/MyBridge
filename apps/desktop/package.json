@@ -1,0 +1,9 @@
+{
+  "name": "@mybridge/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": {
+    "@mybridge/device-bridge-core": "0.1.0"
+  }
+}

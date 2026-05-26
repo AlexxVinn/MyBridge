@@ -1,0 +1,14 @@
+{
+  "name": "mybridge",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "typecheck": "tsc -b"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
